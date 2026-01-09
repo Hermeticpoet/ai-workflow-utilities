@@ -1,0 +1,5 @@
+google.com
+example
+openai.com
+-notvalid.com
+test.org

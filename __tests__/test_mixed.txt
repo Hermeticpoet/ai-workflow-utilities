@@ -1,0 +1,4 @@
+Check this: https://example.com/page?id=123
+No URL here.
+Another one: http://openai.com/research
+Duplicate: https://example.com/page?id=123

@@ -1,0 +1,11 @@
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore test output files
+__tests__/*.out
+__tests__/*.log
+__tests__/*.tmp
+
+# Ignore macOS metadata
+.DS_Store

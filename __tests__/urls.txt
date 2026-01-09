@@ -1,0 +1,2 @@
+https://example.com/page?id=123
+http://openai.com/research

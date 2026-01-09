@@ -36,6 +36,21 @@ python scripts/url_extractor.py mixed_content.txt urls.txt
 
 ---
 
+## Testing the Utilities
+
+The `__tests__` folder contains small input files used to manually verify that each script behaves as expected.
+These are not automated tests — just simple, reproducible examples.
+
+To run the tests, execute the scripts from the repository root and point them at the files inside `__tests__`:
+
+```zsh
+python3 scripts/domain_validator.py __tests__/test_domains.txt __tests__/results_domains.txt
+python3 scripts/text_cleaner.py __tests__/test_text.txt __tests__/cleaned_text.txt
+python3 scripts/url_extractor.py __tests__/test_mixed.txt __tests__/urls.txt
+```
+
+After running the commands, the output files will appear inside the `__tests__` directory.
+
 ## How I Used AI to Build These Utilities
 
 These utilities were created using an AI‑assisted workflow. I defined the requirements, logic, and structure for each script, then used AI tools to help generate and refine the Python code. This approach allowed me to focus on clarity, correctness, and reproducibility while keeping the scripts small, readable, and easy to adapt. Each utility demonstrates how AI can support lightweight automation without replacing human oversight or reasoning.

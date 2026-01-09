@@ -1,0 +1,5 @@
+google.com	VALID
+example	INVALID
+openai.com	VALID
+-notvalid.com	INVALID
+test.org	VALID
