@@ -29,9 +29,9 @@ These utilities reflect practical tasks that come up frequently in AI‑assisted
 From the repository root:
 
 ```zsh
-python scripts/domain_validator.py input_domains.txt output_results.txt
-python scripts/text_cleaner.py raw_text.txt cleaned_text.txt
-python scripts/url_extractor.py mixed_content.txt urls.txt
+python3 scripts/domain_validator.py input_domains.txt output_results.txt
+python3 scripts/text_cleaner.py raw_text.txt cleaned_text.txt
+python3 scripts/url_extractor.py mixed_content.txt urls.txt
 ```
 
 ---
